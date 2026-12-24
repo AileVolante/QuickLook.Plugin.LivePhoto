@@ -1,0 +1,6 @@
+dist/
+*.dll
+*.mov
+*.livp
+*.heic
+*.qlplugin
